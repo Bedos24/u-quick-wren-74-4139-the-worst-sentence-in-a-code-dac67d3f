@@ -8,7 +8,7 @@ import { dirname } from "node:path";
 const PRAISE: string = "Nice work — I rewrote your whole PR";
 const SETUP: string = "in my head while reading it,";
 const DEMAND: string = "so can you just make the code";
-const STING: string = "match what I imagined?";
+const STING: string = "match the version I imagined?";
 
 function renderLine(): string {
   return [PRAISE, SETUP, DEMAND, STING].join(" ");
